@@ -4,4 +4,7 @@
   <url><loc>https://iraniwebpro.ir/services/corporate/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://iraniwebpro.ir/services/ecommerce/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://iraniwebpro.ir/services/real-estate/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://iraniwebpro.ir/portfolio/architecture/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://iraniwebpro.ir/portfolio/online-store/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://iraniwebpro.ir/portfolio/custom-website/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>
